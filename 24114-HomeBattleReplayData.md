@@ -37,6 +37,7 @@ User events on the dashboard. Buttons pressed on the 4 slots or emote will gener
     - **2** slot 2 pressed
     - **3** slot 3 pressed
     - **4** slot 4 pressed
+    - **2** "wow"
     - **17** thumbs up
     - **18** mad face
     - **19** sad face
