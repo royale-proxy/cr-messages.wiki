@@ -43,4 +43,4 @@ User events on the dashboard. Buttons pressed on the 4 slots or emote will gener
 4. **type** Type of dashboard button pressed
     - **1** card select
     - **3** emote select
-5. ** ticks ** Time of event
+5. **ticks** Time of event
