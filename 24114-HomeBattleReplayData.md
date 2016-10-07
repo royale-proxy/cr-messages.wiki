@@ -1,10 +1,10 @@
 ## avatar1
 Describes player 1
 
-1. accountID.lo accountId low bits
-2. accountID.hi accountId high bits
-3. expPoints Experience points on current level
-4. expLevel Experience level
+1. **accountID.lo** accountId low bits
+2. **accountID.hi** accountId high bits
+3. **expPoints** Experience points on current level
+4. **expLevel** Experience level
 
 ## deck1
 Player 1 cards.
@@ -14,6 +14,18 @@ Player 1 cards.
 3. **d** card type
 4. **newu** unknown
 5. **rcnt** unknown
+
+## cmd
+Battlefield events.
+
+1. **idx** card index (0 based) played from player's deck. Valid values are 0 through 7.
+2. **t** Time of event
+3. **idLo** accountId low bits
+4. **gid** card type
+5. **idHi** accountId high bits
+6. **py** y position deployed
+7. **px** x position deployed
+8. **t2** Time of card reveal
 
 ## evt
 User events on the dashboard. Buttons pressed on the 4 slots or emote will generate a evt block.
@@ -31,3 +43,4 @@ User events on the dashboard. Buttons pressed on the 4 slots or emote will gener
 4. **type** Type of dashboard button pressed
     - **1** card select
     - **3** emote select
+5. ** ticks ** Time of event
