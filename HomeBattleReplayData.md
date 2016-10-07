@@ -1,6 +1,16 @@
 # HomeBattleReplayData 24114
 20 ticks is 1 second. There is exactly 20 ticks between when card is deployed to when card is shown.
 
+## battle
+
+1. **tournament** Tournament card levels enforced
+2. **avatar0**
+3. **avatar1**
+4. **deck0**
+5. **deck1**
+6. **location** Location of the prize chest
+7. **arena** Arena
+
 ## avatar1
 Describes player 1
 
