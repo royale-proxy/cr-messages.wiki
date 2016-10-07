@@ -8,8 +8,8 @@
 3. **avatar1**
 4. **deck0**
 5. **deck1**
-6. **location** Prize chest location
-7. **arena** Arena hosting the battle
+6. **location** location hosting the battle
+7. **arena** prize chest from this arena
 
 ## avatar1
 Describes player 1
