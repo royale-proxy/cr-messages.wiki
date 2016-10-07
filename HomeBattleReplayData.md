@@ -1,4 +1,4 @@
-# HomeBattleReplayData
+# HomeBattleReplayData 24114
 20 ticks is 1 second. There is exactly 20 ticks between when card is deployed to when card is shown.
 
 ## avatar1
@@ -36,16 +36,18 @@ User events on the dashboard. Buttons pressed on the 4 slots or emote will gener
 1. **id_hi** accountId high bits
 2. **id_lo** accountId low bits
 3. **params**
-    - **1** slot 1 pressed
-    - **2** slot 2 pressed
-    - **3** slot 3 pressed
-    - **4** slot 4 pressed
-    - **0** good luck
-    - **2** "wow"
-    - **17** thumbs up
-    - **18** mad face
-    - **19** sad face
-    - **20** happy face
+    - **1** card type: slot 1 pressed
+    - **2** card type: slot 2 pressed
+    - **3** card type: slot 3 pressed
+    - **4** card type: slot 4 pressed
+    - **0** emote type: good luck
+    - **2** emote type: "wow"
+    - **4** emote type: "good game"
+    - **5** emote type: "oops"
+    - **17** emote type: thumbs up
+    - **18** emote type: mad face
+    - **19** emote type: sad face
+    - **20** emote type: happy face
 4. **type** Type of dashboard button pressed
     - **1** card select
     - **3** emote select
