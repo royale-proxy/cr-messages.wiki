@@ -1,5 +1,5 @@
 # HomeBattleReplayData 24114
-20 ticks is 1 second. There is exactly 20 ticks between when card is deployed to when card is shown.
+20 ticks is 1 second. There is exactly 20 ticks between when card is used.
 
 ## battle
 
