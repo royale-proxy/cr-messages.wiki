@@ -1,6 +1,7 @@
 # Here are the possible SCIDs
 * 5: Resources
 * 16: Badge
+* 19: Chest Type
 * 26: Troops
 * 27: Buildings
 * 28: Spells
