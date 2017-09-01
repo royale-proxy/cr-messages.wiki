@@ -10,5 +10,6 @@
 * 60: Achievements
 * 65: Challenge
 * 72: Game Mode
+* 83: King Skin
 
 Please note that not all the SCIDs are included, we are still in discovery mode.
