@@ -51,7 +51,9 @@ User events on the dashboard. Buttons pressed on the 4 slots or emote will gener
     - **3** card type: slot 3 pressed
     - **4** card type: slot 4 pressed
     - **0** emote type: good luck
+    - **1** emote type: "well played"
     - **2** emote type: "wow"
+    - **3** emote type: "thanks"
     - **4** emote type: "good game"
     - **5** emote type: "oops"
     - **17** emote type: thumbs up
